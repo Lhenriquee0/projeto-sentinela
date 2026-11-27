@@ -619,6 +619,14 @@
       "medicacao": "Dramin",
       "obs": "",
       "createdAt": "2026-08-06T13:29:47.190Z"
+    },
+    {
+      "id": 1795788263278,
+      "paciente": "kinder ovo ",
+      "diagnostico": "",
+      "medicacao": "Amoxicilina",
+      "obs": "",
+      "createdAt": "2026-11-27T14:04:23.278Z"
     }
   ]
 }
